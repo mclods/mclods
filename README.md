@@ -80,7 +80,7 @@ Coming soon! I'm working on projects that demonstrate my experience with:
 
 ---
 
-### GitHub Stats
+### 📈 GitHub Stats
 
 [![GitHub Stats](https://github-stats-extended.vercel.app/api?username=mclods&show_icons=true&include_all_commits=true&theme=buefy)](https://github-stats-extended.vercel.app/api?username=mclods&show_icons=true&include_all_commits=true&theme=buefy)
 
@@ -91,6 +91,7 @@ Coming soon! I'm working on projects that demonstrate my experience with:
 ### 🤝 Connect With Me
 
 - 💼 LinkedIn: [sagnik-chakraborty-dev](https://www.linkedin.com/in/sagnik-chakraborty-dev/)
+- 🌐 X: [@SagnikC11970787](https://x.com/SagnikC11970787)
 
 ---
 
